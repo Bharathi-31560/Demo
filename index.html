@@ -1,21 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
-    <title>task2</title>
-    <style>
-        new{
-            color:black;
-            font-family:arial;
-            font-weight: bold;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>JavaScript Integration Demo</title>
+
+  <!-- Internal JavaScript -->
+  <script>
+    function showInternalMessage() {
+      alert("This is internal JavaScript!");
+    }
+  </script>
+
+  <!-- External JavaScript -->
+  <script src="external.js"></script>
 </head>
 <body>
-<h1 class="new">WELCOME</h1>
-     <a href="table.html"target="content">table</a><br>
-     <a href="task.html"target="content">task</a><br>
-     <a href="info.html"target="content">info</a><br>
-     <a href="demojs.html"target="content">Demojs</a>
+  <h1>JavaScript Integration Types</h1>
+
+  <!-- Inline JavaScript -->
+  <button onclick="alert('This is inline JavaScript!')">Click for Inline JS</button>
+
+  <!-- Internal JavaScript Trigger -->
+  <button onclick="showInternalMessage()">Click for Internal JS</button>
+
+  <!-- External JavaScript Trigger -->
+  <button onclick="showExternalMessage()">Click for External JS</button>
 </body>
 </html>
